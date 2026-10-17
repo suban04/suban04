@@ -5,7 +5,7 @@
 </p>
 
 <h3 align="center">
-💻 B.Tech CSE Student • Java Full Stack Developer • Spring Boot Enthusiast
+💻 B.Tech CSE Student •  Full Stack Developer • Spring Boot Enthusiast
 </h3>
 
 <p align="center">
